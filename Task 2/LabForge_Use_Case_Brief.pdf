@@ -1,0 +1,89 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R >> >> /Contents 7 0 R >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Length 2778 >>
+stream
+BT /F1 23 Tf 0.08 0.22 0.35 rg 48 790 Td (LabForge AI) Tj ET
+BT /F1 13 Tf 48 765 Td (ITI Generative AI | Departmental use-case brief) Tj ET
+BT /F1 16 Tf 48 740 Td (Problem and proposed solution) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 710 Td (Computer Science instructors must prepare programming exercises for students with) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 694 Td (different levels of experience. Repeated errors can reveal conceptual gaps, yet manually) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 678 Td (reviewing submissions and designing targeted exercises consumes teaching time. A static) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 662 Td (exercise bank cannot readily adapt to new learning objectives or emerging) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 646 Td (misconceptions.) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 618 Td (LabForge AI proposes an instructor-facing assistant that generates three levels of) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 602 Td (programming labs from approved learning objectives and synthetic or locally aggregated) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 586 Td (error categories. For example, confusion between mutation and crossover in genetic) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 570 Td (algorithms can trigger a focused exercise comparing their effects. The system produces) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 554 Td (starter code, hints, test cases and a grading rubric for instructor review. It does not) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 538 Td (grade students or publish content automatically.) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 510 Td (Generative AI fits because the output is open-ended educational content, not a fixed) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 494 Td (classification decision. A language model can generate alternative explanations, code) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 478 Td (and exercises in context. Conventional rules remain useful for input validation,) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 462 Td (deterministic testing and aggregation. The proposed workflow is: approved objectives and) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 446 Td (locally aggregated error categories - privacy review - language model - draft labs -) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 430 Td (isolated code testing - instructor approval - publication.) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 402 Td (A pilot should compare instructor preparation time, proportion of generated tests) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 386 Td (passing, rubric alignment and instructor-rated quality against manually prepared labs.) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 370 Td (No improvement is claimed before evaluation.) Tj ET
+BT /F1 10 Tf 48 40 Td (Computer Science Department | Page 1 of 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Length 2852 >>
+stream
+BT /F1 23 Tf 0.08 0.22 0.35 rg 48 790 Td (LabForge AI) Tj ET
+BT /F1 13 Tf 48 765 Td (ITI Generative AI | Departmental use-case brief) Tj ET
+BT /F1 16 Tf 48 740 Td (Risks, privacy and governance) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 710 Td (Generated code may contain bugs, insecure dependencies or fabricated explanations.) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 694 Td (Instructors must review every draft, and tests should execute only in a restricted) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 678 Td (sandbox with no network or institutional credentials. Generated difficulty levels may be) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 662 Td (inconsistent; a common rubric and instructor calibration are required. Excessive hints) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 646 Td (can undermine independent learning, so hints should precede solutions. Prompt injection) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 630 Td (and accidental disclosure require strict input allowlists, local processing and manual) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 614 Td (review. An external API outage should not interrupt existing teaching workflows.) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 586 Td (The following must never leave the institution: student names, IDs, contact details,) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 570 Td (grades, identifiable submissions, unpublished exams and answer keys, confidential) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 554 Td (research, internal administrative records, credentials and restricted course materials.) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 538 Td (Raw student data must remain in approved institutional systems. Only approved public) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 522 Td (learning objectives and sufficiently aggregated, non-identifying error categories may be) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 506 Td (sent to an authorized external service. Small groups and rare errors should be) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 490 Td (suppressed to reduce re-identification risk. If approval is unavailable, use a locally) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 474 Td (hosted model or manual preparation.) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 446 Td (The prototype uses synthetic examples only and is not a production privacy gateway.) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 430 Td (Institutional IT and academic leadership must approve deployment, access controls,) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 414 Td (retention and vendor terms. The instructor remains accountable for all published) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 398 Td (content. A pilot should be stopped if sensitive information is exposed or generated) Tj ET
+BT /F1 11 Tf 0.12 0.15 0.19 rg 48 382 Td (material cannot be reliably verified.) Tj ET
+BT /F1 10 Tf 48 40 Td (Computer Science Department | Page 2 of 2) Tj ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000373 00000 n 
+0000000443 00000 n 
+0000003272 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+6175
+%%EOF
