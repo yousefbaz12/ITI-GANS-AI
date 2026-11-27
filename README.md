@@ -29,6 +29,12 @@ Coursework, labs, and small projects, added week by week as I learn.
 
 ---
 
+## Assignments
+
+- [Task 1 — NASA](Task%201/)
+- [Task 2 — LabForge AI](Task%202/)
+- [Task 3 — SmartPrompt](Task%203/)
+
 ## About
 
 Hi, and welcome! This repository is where I keep my work from the ITI Generative AI track.
@@ -457,7 +463,7 @@ Week 2 is a written assignment and does not require Python or an API key.
 Navigate to the project folder:
 
 ```powershell
-cd Week-01-NASA
+cd "Task 1"
 ```
 
 Create and activate a virtual environment:
@@ -506,7 +512,7 @@ No additional software dependencies or API credentials are required.
 Navigate to the project folder:
 
 ```powershell
-cd Week-03-SmartPrompt
+cd "Task 3"
 ```
 
 Create and activate a virtual environment:
@@ -653,15 +659,15 @@ https://openai.com/api/pricing/
 ```text
 ITI-GANS-AI/
 │
-├── Week-01-NASA/
+├── Task 1/
 │   ├── main.py
 │   ├── requirements.txt
 │   └── .env.example
 │
-├── Week-02-Use-Case/
-│   └── Use_Case_Brief.pdf
+├── Task 2/
+│   └── Use_Case_Brief.md
 │
-├── Week-03-SmartPrompt/
+├── Task 3/
 │   ├── main.py
 │   ├── requirements.txt
 │   ├── .env.example
